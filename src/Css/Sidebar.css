@@ -1,0 +1,23 @@
+.overrall-side{
+
+}
+.sidebar-head{
+  margin-top: 8px;
+  /* border: 1px solid red; */
+}
+.infobox{
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+  margin-left: 8px;
+  margin-top: 10px;
+}
+.infobox.selected {
+  background-color: #dff7f7;
+}
+.options {
+  margin-left: auto;
+  font-size: 1.4rem;
+  color: black;
+  cursor: pointer;
+}

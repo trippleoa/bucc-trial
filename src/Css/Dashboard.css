@@ -1,0 +1,20 @@
+*{
+  font-family: manrope;
+}
+.dashboard-head{
+  display: flex;
+  
+}
+.patient-sidebar{
+  top: 122px;
+left: 18px;
+width: 280px;
+height: 554px;
+/* UI Properties */
+background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+background: #FFFFFF 0% 0% no-repeat padding-box;
+border-radius: 16px;
+opacity: 1;
+/* border: 1px solid red; */
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}

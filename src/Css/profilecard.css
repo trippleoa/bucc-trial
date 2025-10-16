@@ -1,0 +1,34 @@
+.profilecard-head{
+  top: 108px;
+left: 1216px;
+width: 267px;
+height: 673px;
+margin-left: 25px;
+background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+background: #FFFFFF 0% 0% no-repeat padding-box;
+border-radius: 16px;
+opacity: 1;
+/* box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); */
+/* border: 1px solid red; */
+}
+.jess-head{
+  margin-top: 10px;
+}
+.dob{
+  display: flex;
+}
+.dob{
+  margin-bottom: 10px;
+}
+.jess-but{
+  margin-top: 25px;
+  margin-left: 45px;
+}
+.but{
+  background-color: #01F0D0;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+  width: 135px;
+}

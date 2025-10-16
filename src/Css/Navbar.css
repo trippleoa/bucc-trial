@@ -1,0 +1,79 @@
+*{
+  font-family: manrope;
+}
+.nav-head{
+top: 18px;
+left: 18px;
+width: 1230px;
+height: 72px;
+background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+background: #FFFFFF 0% 0% no-repeat padding-box;
+border-radius: 70px;
+opacity: 1;
+/* border: 1px solid red; */
+margin-bottom: 25px;
+display: flex;
+background-color: #FFFFFF;
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.logo{
+top: 30px;
+left: 50px;
+width: 290px;
+height: 48px;
+background: transparent  0% 0% no-repeat padding-box;
+opacity: 1;
+/* border: 1px solid red; */
+margin-right: 95px;
+}
+.nav{
+display: flex;
+/* border: 1px solid red; */
+top: 23px;
+left: 473px;
+width: 663px;
+height: 63px;
+opacity: 1;
+width: 500px;
+height: 63px;
+margin-top: 15px;
+margin-right: 90px;
+}
+.over a {
+  text-decoration: none;
+  color: black;
+  font-size: 14px;
+  font-weight: 600;
+}
+.pant{
+  background-color: #01F0D0;
+  border-radius: 50px;
+  height: 15px;
+}
+.over{
+  margin-right: 25px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+}
+.bar{
+display: flex;
+margin-top: 15px;
+margin-left: 50px;
+gap: 8px;
+width: 241px;
+height: 44px;
+opacity: 1;
+/* border: 1px solid red; */
+}
+.bar-text{
+  display: block;
+}
+.bar-icon{
+  margin-top: 10px;
+  margin-left: 5px;
+  cursor: pointer;
+}
+/* 
+top: 32px;
+left: 1309px; */

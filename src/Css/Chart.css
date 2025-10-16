@@ -1,0 +1,45 @@
+.diag-head{
+top: 122px;
+left: 417px;
+width: 620px;
+margin-left: 25px;
+height: 673px;
+/* UI Properties */
+background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+background: #FFFFFF 0% 0% no-repeat padding-box;
+border-radius: 16px;
+opacity: 1;
+  /* border: 1px solid red; */
+}
+.graph-head{
+top: 215px;
+left: 437px;
+width: 556px;
+height: 258px;
+/* height: 298px; */
+background: #F4F0FE 0% 0% no-repeat padding-box;
+border-radius: 12px;
+opacity: 1;
+margin-left: 35px;
+display: flex;
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.patient-box{
+  display: flex;
+  margin-left: 70px;
+}
+.rec{
+  /* margin-right: 80px;
+  padding-right: 32px;
+  align-items: center; */
+  margin-right: 80px;
+  align-items: center;
+  margin-top: 20px;
+  margin-left: -25px;
+   width: 200px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  transition: transform 0.2s ease-in-out;
+}
